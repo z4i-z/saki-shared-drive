@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saki Shared Drive</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #FAFAF8;
+      color: #1F1E1C;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 1px solid #E5E3DD;
+      border-radius: 12px;
+      padding: 36px 32px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+    .sub { color: #635E57; margin: 0 0 24px; font-size: 15px; }
+    h2 { margin: 28px 0 10px; font-size: 18px; border-bottom: 1px solid #E5E3DD; padding-bottom: 6px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    a { color: #9E4726; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { margin-top: 28px; padding-top: 16px; border-top: 1px solid #E5E3DD; font-size: 14px; color: #635E57; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Saki Shared Drive</h1>
+    <p class="sub">Personal Google Drive Sync &amp; Archive Utility (powered by rclone)</p>
+
+    <h2>Overview / 應用程式簡介</h2>
+    <p>
+      <strong>Saki Shared Drive</strong> is a private, personal-use command-line utility built around the open-source tool
+      <code>rclone</code> to organize, back up, and archive the application owner's own documents and media files to their
+      personal Google Drive.
+    </p>
+    <p>
+      <strong>Saki Shared Drive</strong> 是一個僅供應用程式擁有人個人使用的 Google Drive 檔案同步與歸檔工具（透過開源命令行工具 <code>rclone</code> 運作），用於整理及備份擁有人自有的文件與影音成品至個人 Google Drive。
+    </p>
+
+    <h2>Scope &amp; Access / 權限與使用邊界</h2>
+    <ul>
+      <li>This application has no public download, public sign-up, or third-party hosting service; client credentials are not distributed and are used exclusively by the owner on their own private host.</li>
+      <li>本工具無公開下載或公開登入入口，亦不對外分發客戶端憑證，僅由應用程式擁有人於自有伺服器本機執行。</li>
+      <li>It requests only the minimal Google Drive scope (<code>https://www.googleapis.com/auth/drive.file</code>) to access files and folders created or explicitly opened by this application. It does not access Google Photos or unrelated Drive files.</li>
+      <li>本工具僅請求最小範圍權限（<code>drive.file</code>），僅存取本工具建立或擁有人明確指定的檔案與資料夾，不會讀取 Google Photos 或其他未授權雲端檔案。</li>
+    </ul>
+
+    <div class="meta">
+      <p><strong>Privacy Policy / 私隱政策：</strong> <a href="./privacy.html">https://z4i-z.github.io/saki-shared-drive/privacy.html</a></p>
+      <p><strong>Contact / 聯絡方式：</strong> <a href="https://github.com/z4i-z/saki-shared-drive/issues">GitHub Issues (z4i-z/saki-shared-drive)</a></p>
+    </div>
+  </main>
+</body>
+</html>
